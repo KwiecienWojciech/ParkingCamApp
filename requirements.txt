@@ -1,0 +1,13 @@
+PySide6==6.9.0
+
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+torch==2.7.0
+ultralytics==8.3.142
+
+paddleocr==2.7.3
+paddlepaddle==2.6.2
+
+Pillow==11.2.1
+openpyxl==3.1.5
